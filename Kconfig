@@ -1,0 +1,17 @@
+menu "App Options"
+
+config APP_SNTP_SERVER
+    string "SNTP server (IPv4 ou IPv6 literal)"
+    default "129.6.15.28"  # time.nist.gov (exemplo)
+
+config APP_SNTP_POLL_INTERVAL_SEC
+    int "Intervalo de sincronização (s)"
+    default 60
+    range 5 3600
+
+config APP_SNTP_TIMEOUT_MS
+    int "Timeout da requisição SNTP (ms)"
+    default 5000
+    range 500 60000
+
+endmenu
